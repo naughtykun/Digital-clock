@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url(beatrice.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  p {
+    font-family: monospace;
+    font-size: 4rem;
+    background: linear-gradient(90deg, #CCB666, #FAF0AF);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+  }
+  #clock {
+    font-family: monospace;
+    font-size: 15vw;
+    text-align: center;
+    font-weight: bold;
+
+  } 
